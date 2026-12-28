@@ -1,0 +1,6 @@
+{
+  "name": "Mountain Log Hauler",
+  "description": "3D mountain logging truck simulator with 4 trucks, 20 progressive levels, realistic physics, dynamic cargo, weather, and procedural audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
